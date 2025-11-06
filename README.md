@@ -1,5 +1,6 @@
 # 💫 About Me:
-I'm currently working on a python back-end project with a collaboration with one of my colleague. <br>I have learnt the basics of C language and have been recently focusing on learning other robust like python and related frameworks.
+A B.Tech 3rd Sem Student Presently Studying In PES University. Looking Forward to be desperate learner and passionate person. Currently focusing on self-growth, improvements and habit development. Looking for collabs 
+Quote:- !!!Life is all about hardwork!!!
 
 
 ## 🌐 Socials:
